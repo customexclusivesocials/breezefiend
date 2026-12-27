@@ -1,23 +1,33 @@
-# Breeze Fiend: website and Artist HQ
-## Publish on GitHub Pages
-1. Create a public GitHub repository, for example `breeze-fiend`.
-2. Choose **Add file > Upload files** and upload everything in this folder. Commit.
-3. Open **Settings > Pages**. Source: **Deploy from a branch**, branch **main**, folder **/ (root)**. Save.
-4. After a minute or two the site is at `https://YOURNAME.github.io/breeze-fiend/`. The HQ is at `/hq.html`.
+# Breeze Fiend — Official Website + Artist HQ
 
-## Before sharing
-- Booking email: set `EMAIL` in `script.js` (it will be publicly visible).
-- Photo: the main image is `assets/hero.jpg`. Upload the whole `assets` folder.
-- Confirm with him: the Instagram handle (@anythingbuteli, from Linktree), the bio, and the LiE2U release year.
-- No TikTok link was found. Blessings and Drip Or Drown were not on the Apple Music artist page; add them once confirmed.
+Static HTML/CSS/vanilla JavaScript project for GitHub Pages. No build step, Node.js, server, or paid hosting is required.
 
-## Privacy
-The HQ is a local prototype with no login. Anyone can open the page and read the built-in plan, but your entries stay in your own browser.
-Clearing browser data erases them. Use **Back up** weekly. Backups do not include uploaded audio files.
+## Files
+- `index.html` — public artist website
+- `hq.html` — Artist HQ local prototype
+- `style.css` — shared styling
+- `script.js` — website and dashboard functionality
+- `assets/hero.webp` — current hero photograph
 
-## Positioning (recommendation, not fact)
-Buffalo independent with a playful, collaborative catalog. Lead with personality and features rather than copying the city's grittier street-rap lane. Confirm by listening with him.
-Likely audience to test: underground hip-hop listeners in Buffalo and western New York, ages 18 to 30. No audience data has been checked.
+## Publish with GitHub Pages
+1. Download and unzip this project.
+2. Open the GitHub repository for the Breeze Fiend website.
+3. Upload the **contents** of the `breeze-fiend` folder to the repository root (so `index.html` is at the root, not inside an extra nested folder).
+4. Commit the upload to your publishing branch.
+5. Open **Settings → Pages**.
+6. Under **Build and deployment**, choose **Deploy from a branch**, select your main branch and `/(root)`, then save.
+7. The public site will be at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`; Artist HQ is at `/hq.html`.
 
-## Adding Supabase later
-All data is read and written through `list()`, `save()` and `idb()` in `script.js`. Replace these with Supabase Auth, tables with row-level security, and a private Storage bucket.
+## Artist HQ privacy and backups
+Artist HQ is a **local browser prototype**, not a secure private account. Dashboard entries are stored in the browser on the device where they are entered. They do not sync between devices or users. Anyone who can open the HQ page can see the interface and built-in plan; do not enter passwords, payment details, confidential contracts, or other sensitive information.
+
+Use **Back up** regularly to export dashboard data as JSON. Restore replaces current dashboard data after confirmation. Uploaded audio is stored separately in browser IndexedDB and is not included in the JSON backup; keep original audio files elsewhere. Clearing browser site data can erase locally stored entries and audio. Supabase (Auth, database with row-level security, and private Storage) would be needed for secure accounts and cloud storage later.
+
+## Contact form
+The public contact form is not connected to an email service. It displays a notice directing visitors to the artist's Instagram instead of pretending to send a message. Configure a real form service or confirmed public booking email before relying on it.
+
+## Before launch
+- Confirm the Instagram handle and all social/profile links with the artist.
+- Confirm release dates and discography metadata.
+- Add a confirmed contact method or connect a form service.
+- Test the deployed public page and `/hq.html` on desktop and mobile.
