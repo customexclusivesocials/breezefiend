@@ -6,7 +6,7 @@ header{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;pa
 .mark{font:800 1.15rem var(--d);text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:4px 18px}nav a{text-decoration:none;color:var(--g)}nav a:hover,nav a[aria-current]{color:var(--w);text-decoration:underline}
 section{padding:48px 5vw;max-width:1200px;margin:auto}
 h1,h2,h3{font-family:var(--d);line-height:1}h1{font-size:clamp(4rem,13vw,10rem);text-transform:uppercase;margin-bottom:16px}h2{font-size:2.3rem;margin-bottom:20px}h3{font-size:1.3rem;margin:24px 0 8px}
-.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end}.hero img{width:100%;max-height:80vh;object-fit:cover;filter:grayscale(1) contrast(1.15)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end}.hero img{width:100%;max-height:80vh;object-fit:cover;filter:none}
 .btn,button,.file{display:inline-block;background:none;color:var(--w);border:1px solid var(--g);padding:7px 14px;font:inherit;cursor:pointer;text-decoration:none}.btn{background:var(--w);color:var(--k);margin-top:14px}
 iframe{width:100%;border:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two iframe{aspect-ratio:16/9}
 ul{list-style:none;padding:0}li{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #2a2a28}
@@ -20,3 +20,15 @@ label{font-size:.85rem;color:var(--g)}input[type=checkbox]{width:auto;margin-rig
 progress{width:100%;height:6px;accent-color:var(--m)}details{border-bottom:1px solid #2a2a28;padding:10px 0}summary{cursor:pointer;font-weight:700}
 .bars{display:flex;gap:8px;align-items:end;height:170px;overflow-x:auto}.bars div{min-width:54px;text-align:center;font-size:.75rem}.bars i{display:block;background:var(--m)}
 @media(max-width:700px){.two,form.grid{grid-template-columns:1fr}.hero img{aspect-ratio:4/5;object-fit:cover;object-position:47% 50%}.hero h1{white-space:normal;font-size:17vw}section{padding:32px 5vw}}
+
+/* Small-screen and dashboard usability refinements */
+button:hover,.btn:hover,.file:hover{border-color:var(--m)}
+input,select,textarea{min-width:0}
+.note{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.note button,.note .file{margin:0}
+#app section{padding-top:30px}
+#app form.grid label{display:block}
+#app li{gap:10px}
+#app li>span:last-child{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#app button{font-size:.88rem;padding:5px 10px}
+@media(max-width:700px){header{padding:12px 5vw}nav{gap:8px 12px}.hero{grid-template-columns:1fr;gap:12px}.hero img{max-height:62vh;aspect-ratio:4/5;object-fit:cover;object-position:center}.hero h1{font-size:clamp(3.2rem,16vw,6rem)}.note{padding:12px 5vw}#app section{padding:24px 5vw}form.grid{padding:12px}}
